@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-c8321e?style=flat-square" alt="version 1.0.1">
+  <img src="https://img.shields.io/badge/version-1.1.0-c8321e?style=flat-square" alt="version 1.1.0">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -95,7 +95,7 @@ Le mode reste actif toute la session. Pour l'arrêter, dis `mode normal`.
 |---|---|
 | `lite` | Supprime les formules d'intro, de fin, les compliments et les offres creuses. Garde les explications. |
 | `full` | **Par défaut.** Supprime tout le remplissage, donne la réponse en premier, garde une ligne de *pourquoi*. |
-| `ultra` | `full`, sans le *pourquoi* sauf si tu le demandes. Du code, des commandes et des tableaux plutôt que de la prose. |
+| `ultra` | TL;DR. Une phrase de réponse d'abord, puis 3 lignes max pour la suite. Le *pourquoi* seulement si tu le demandes. |
 
 Change de niveau avec `fluff-be-gone lite`, `fluff-be-gone full` ou `fluff-be-gone ultra`.
 

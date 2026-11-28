@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-c8321e?style=flat-square" alt="version 1.0.1">
+  <img src="https://img.shields.io/badge/version-1.1.0-c8321e?style=flat-square" alt="version 1.1.0">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -97,7 +97,7 @@ It stays on for the whole session. To turn it off, say `fluff back` or `normal m
 |---|---|
 | `lite` | Drops the openers, closers, flattery and empty offers. Keeps the explanations. |
 | `full` | **Default.** Drops all filler, puts the answer first, keeps a one-line *why*. |
-| `ultra` | `full`, minus the *why* unless you ask. Code, commands and tables over prose. |
+| `ultra` | TL;DR. A one-sentence answer first, then 3 lines max for the next step. The *why* only if you ask. |
 
 Switch levels with `fluff-be-gone lite`, `fluff-be-gone full` or `fluff-be-gone ultra`.
 

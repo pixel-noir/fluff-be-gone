@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="fluff-be-gone : dire moins, dire mieux, sans casser la grammaire" width="100%">
+  <img src="assets/banner.svg" alt="fluff-be-gone : dire moins, dire mieux, sans casser la grammaire" width="100%">
 </p>
 
 <p align="center">
@@ -20,6 +20,10 @@ Tu poses une question. Ton agent répond *« Excellente question ! Je serais rav
 
 **fluff-be-gone** garde la réponse et jette le reste.
 
+<p align="center">
+  <img src="assets/fluff-demo.svg" alt="Démo animée : les phrases de remplissage sont barrées, une réponse courte les remplace, 63 % de mots en moins" width="760">
+</p>
+
 ## Pourquoi pas le style « homme des cavernes » ?
 
 Les skills télégraphiques économisent des tokens en supprimant les articles et en écrivant par fragments. Ça marche, mais tu te retrouves à déchiffrer `Inline obj prop → new ref → re-render` à 2 h du matin.
@@ -32,7 +36,7 @@ fluff-be-gone coupe les **phrases inutiles entières**, pas la grammaire. Les r�
 | Phrases complètes | oui | non | **oui** |
 | La réponse arrive en premier | parfois | oui | **oui** |
 | Lisible par un débutant | oui | pas vraiment | **oui** |
-| Mots dans l'exemple ci-dessous | 64 | ~12 | **25** |
+| Mots dans l'exemple ci-dessous | 32 | non mesuré | **22** |
 
 ## Avant / après
 
@@ -78,18 +82,20 @@ Si la réponse est non, la phrase part.
 /plugin install fluff-be-gone@fluff-be-gone
 ```
 
-**Tout agent qui lit les `SKILL.md`** :
+**Claude Code** (manuel, skill personnelle) :
 
 ```bash
 git clone https://github.com/pixel-noir/fluff-be-gone.git
 cp -r fluff-be-gone/skills/fluff-be-gone ~/.claude/skills/
 ```
 
+**Autres agents** qui chargent des fichiers `SKILL.md` : copie `skills/fluff-be-gone/` dans le dossier de skills de ton agent.
+
 ## Utilisation
 
 Dis `sans blabla`, `droit au but`, `va à l'essentiel` ou `fluff-be-gone`. Les déclencheurs anglais (`no fluff`, `be concise`) marchent aussi. L'agent répond toujours dans ta langue.
 
-Le mode reste actif toute la session. Pour l'arrêter, dis `mode normal`.
+Le mode reste actif toute la session. Pour l'arrêter, dis `fluff back`, `normal mode` ou `mode normal`.
 
 | Niveau | Ce qu'il fait |
 |---|---|
@@ -108,6 +114,10 @@ Change de niveau avec `fluff-be-gone lite`, `fluff-be-gone full` ou `fluff-be-go
 > - les étapes numérotées, dans l'ordre
 > - les questions de clarification
 > - une explication complète quand tu es perdu ou que tu demandes *pourquoi*
+
+## Changelog
+
+Voir [CHANGELOG.md](CHANGELOG.md).
 
 ## Crédits
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="fluff-be-gone: say less, mean more, keep the grammar" width="100%">
+  <img src="assets/banner.svg" alt="fluff-be-gone: say less, mean more, keep the grammar" width="100%">
 </p>
 
 <p align="center">
@@ -20,6 +20,10 @@ You ask a question. Your agent answers *"Great question! I'd be happy to help"*,
 
 **fluff-be-gone** keeps the answer and drops the rest.
 
+<p align="center">
+  <img src="assets/fluff-demo.svg" alt="Animated demo: filler sentences get struck through and a short answer replaces them, 63% fewer words" width="760">
+</p>
+
 ## Why not just go caveman?
 
 Telegraphic skills save tokens by dropping articles and writing in fragments. That works, but you end up decoding `Inline obj prop → new ref → re-render` at 2 a.m.
@@ -32,7 +36,7 @@ fluff-be-gone cuts **whole useless sentences** instead of grammar. Replies get s
 | Full sentences | yes | no | **yes** |
 | Answer comes first | sometimes | yes | **yes** |
 | Easy for a newcomer to read | yes | not really | **yes** |
-| Words in the example below | 64 | ~12 | **25** |
+| Words in the example below | 60 | not measured | **22** |
 
 ## Before / after
 
@@ -80,18 +84,20 @@ If the answer is no, the sentence goes.
 /plugin install fluff-be-gone@fluff-be-gone
 ```
 
-**Any agent that reads `SKILL.md`**:
+**Claude Code** (manual, personal skill):
 
 ```bash
 git clone https://github.com/pixel-noir/fluff-be-gone.git
 cp -r fluff-be-gone/skills/fluff-be-gone ~/.claude/skills/
 ```
 
+**Other agents** that load `SKILL.md` files: copy `skills/fluff-be-gone/` into your agent's skills folder.
+
 ## Usage
 
 Say `fluff-be-gone`, `no fluff`, `be concise` or `stop the fluff`. In French, `sans blabla`, `droit au but` or `va à l'essentiel` work too.
 
-It stays on for the whole session. To turn it off, say `fluff back` or `normal mode`.
+It stays on for the whole session. To turn it off, say `fluff back`, `normal mode` or `mode normal`.
 
 | Level | What it does |
 |---|---|
@@ -110,6 +116,10 @@ Switch levels with `fluff-be-gone lite`, `fluff-be-gone full` or `fluff-be-gone 
 > - numbered steps, in order
 > - clarifying questions
 > - a full explanation when you're lost or ask *why*
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- README (EN and FR): SVG banner and animated demo (`assets/banner.svg`, `assets/fluff-demo.svg`), install section split by agent, complete list of stop phrases.
+- Word counts fixed in the README tables and in `SKILL.md` examples (the "before" example is 60 words, not 64; the "after" is 22, not 25). The FR table now counts the FR example (32 → 22).
+- No change to the skill's behaviour.
+
 ## 1.1.0 — 2026-11-28
 
 - `ultra` is now TL;DR: a one-sentence answer first (`**TL;DR:**`), then 3 lines max for the next step. The *why* only on request.

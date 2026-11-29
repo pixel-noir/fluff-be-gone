@@ -61,10 +61,10 @@ Switch with "fluff-be-gone lite|full|ultra".
 
 ## Examples
 
-**Before (64 words)**
+**Before (60 words)**
 > Great question! I'd be happy to help you with that. So, basically, the issue you're seeing is most likely caused by the fact that your environment variable isn't being loaded. Let me explain: Node doesn't read `.env` files automatically. To fix this, you can simply install dotenv. Hope this helps, and let me know if you have any other questions!
 
-**After — full (25 words)**
+**After — full (22 words)**
 > Node doesn't read `.env` automatically, so `API_KEY` is undefined. Load it at startup:
 > ```js
 > import 'dotenv/config';

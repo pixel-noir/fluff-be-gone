@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="fluff-be-gone : dire moins, dire mieux, sans casser la grammaire" width="100%">
+  <img src="assets/banner.png" alt="fluff-be-gone : dire moins, dire mieux, sans casser la grammaire" width="100%">
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.1.1-c8321e?style=flat-square" alt="version 1.1.1">
+  <img src="https://img.shields.io/badge/version-1.1.2-c8321e?style=flat-square" alt="version 1.1.2">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -21,7 +21,7 @@ Tu poses une question. Ton agent répond *« Excellente question ! Je serais rav
 **fluff-be-gone** garde la réponse et jette le reste.
 
 <p align="center">
-  <img src="assets/fluff-demo.svg" alt="Démo animée : les phrases de remplissage sont barrées, une réponse courte les remplace, 63 % de mots en moins" width="760">
+  <img src="assets/fluff-demo.gif" alt="Démo animée : les phrases de remplissage sont barrées, une réponse courte les remplace, 63 % de mots en moins" width="760">
 </p>
 
 ## Pourquoi pas le style « homme des cavernes » ?

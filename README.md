@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="assets/banner.png" alt="fluff-be-gone: say less, mean more, keep the grammar" width="100%">
-</p>
-
-<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-1.1.4-c8321e?style=flat-square" alt="version 1.1.4">
+  <img src="https://img.shields.io/badge/version-1.1.5-c8321e?style=flat-square" alt="version 1.1.5">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -19,10 +15,6 @@
 You ask a question. Your agent answers *"Great question! I'd be happy to help"*, restates what you said, explains what it's about to do, does it, sums it all up, then asks if you have any other questions.
 
 **fluff-be-gone** keeps the answer and drops the rest.
-
-<p align="center">
-  <img src="assets/fluff-demo.gif" alt="Animated demo: filler sentences get struck through and a short answer replaces them, 63% fewer words" width="760">
-</p>
 
 ## Why not just go caveman?
 

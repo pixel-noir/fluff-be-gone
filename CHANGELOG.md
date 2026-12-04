@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 — 2026-12-04
+
+- Directory resubmission: banner and demo images removed from the plugin and the READMEs, since the automated review refuses images it cannot check. No change to the skill's behaviour.
+
 ## 1.1.4 — 2026-12-04
 
 - README (EN and FR): the manual install block (`git clone` then `cp -r`) is replaced by plain download instructions, to pass the directory's download-and-execute check. Install via `/plugin marketplace add` is unchanged.

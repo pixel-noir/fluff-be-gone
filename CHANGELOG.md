@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 — 2026-12-04
+
+- Directory resubmission: unused `assets/header.png` removed. No change to the skill's behaviour.
+
 ## 1.1.2 — 2026-11-30
 
 - README (EN and FR): banner and animated demo now ship as PNG and GIF instead of SVG, to meet the plugin directory rules. Animations unchanged.

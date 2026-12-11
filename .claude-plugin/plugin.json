@@ -1,6 +1,6 @@
 {
   "name": "fluff-be-gone",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Strips filler from agent replies (preambles, recaps, flattery, stacked hedges, empty offers) while keeping normal, readable sentences.",
   "author": {
     "name": "pixel-noir",

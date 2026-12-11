@@ -55,12 +55,6 @@ Si la réponse est non, la phrase part.
 
 </details>
 
-## L'obtenir
-
-**Claude Code** : ce dépôt est aussi une marketplace de plugins. Ajoute `pixel-noir/fluff-be-gone` depuis le menu des plugins, puis active **fluff-be-gone**.
-
-**Autres agents** qui chargent des fichiers de skill : copie le dossier `skills/fluff-be-gone` dans le dossier de skills de ton agent.
-
 ## Utilisation
 
 Dis `sans blabla`, `droit au but`, `va à l'essentiel` ou `fluff-be-gone`. Les déclencheurs anglais (`no fluff`, `be concise`) marchent aussi. L'agent répond toujours dans ta langue.

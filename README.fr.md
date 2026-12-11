@@ -55,6 +55,10 @@ Si la réponse est non, la phrase part.
 
 </details>
 
+## Où le trouver
+
+**fluff-be-gone** est dans l'annuaire Claude. Les liens sont sur la [page principale](./).
+
 ## Utilisation
 
 Dis `sans blabla`, `droit au but`, `va à l'essentiel` ou `fluff-be-gone`. Les déclencheurs anglais (`no fluff`, `be concise`) marchent aussi. L'agent répond toujours dans ta langue.

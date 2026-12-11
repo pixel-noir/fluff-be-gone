@@ -1,14 +1,4 @@
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-1.1.5-c8321e?style=flat-square" alt="version 1.1.5">
-  <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Claude Code plugin">
-  <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
-  <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
-</p>
-
-<p align="center">
-  <b>English</b> · <a href="README.fr.md">Français</a>
-</p>
+**English** · [Français](README.fr.md)
 
 ---
 
@@ -28,7 +18,7 @@ fluff-be-gone cuts **whole useless sentences** instead of grammar. Replies get s
 | Full sentences | yes | no | **yes** |
 | Answer comes first | sometimes | yes | **yes** |
 | Easy for a newcomer to read | yes | not really | **yes** |
-| Words in the example below | 60 | not measured | **22** |
+| Words in the example below | 69 | not measured | **28** |
 
 ## Before / after
 
@@ -37,18 +27,17 @@ fluff-be-gone cuts **whole useless sentences** instead of grammar. Replies get s
 <tr>
 <td>
 
-Great question! I'd be happy to help you with that. So, basically, the issue you're seeing is most likely caused by the fact that your environment variable isn't being loaded. Let me explain: Node doesn't read `.env` files automatically. To fix this, you can simply install dotenv. Hope this helps, and let me know if you have any other questions!
+Great question! I'd be happy to help you with that. So, basically, the issue you're seeing is most likely caused by the fact that your function uses a list as a default value. Let me explain: Python only creates default values once, when the function is defined. To fix this, you can simply use None instead. Hope this helps, and let me know if you have any other questions!
 
 </td>
 <td>
 
-Node doesn't read `.env` automatically, so `API_KEY` is undefined. Load it at startup:
+Python creates default values once, so every call shares the same list. Default to `None` instead:
 
-```js
-import 'dotenv/config';
+```python
+def add(item, items=None):
+    items = [] if items is None else items
 ```
-
-Or run `node --env-file=.env app.js` (Node 20.6+).
 
 </td>
 </tr>
@@ -67,16 +56,11 @@ If the answer is no, the sentence goes.
 
 </details>
 
-## Install
+## Get it
 
-**Claude Code** (as a plugin):
+**Claude Code**: this repository is also a plugin marketplace. Add `pixel-noir/fluff-be-gone` from the plugin menu, then enable **fluff-be-gone**. The [Claude Code plugin docs](https://code.claude.com/docs/en/plugins/overview) show how.
 
-```text
-/plugin marketplace add pixel-noir/fluff-be-gone
-/plugin install fluff-be-gone@fluff-be-gone
-```
-
-**Other agents** that load `SKILL.md` files: download the `skills/fluff-be-gone` folder from this repository and put it in your agent's skills folder.
+**Other agents** that load skill files: copy the `skills/fluff-be-gone` folder into your agent's skills folder.
 
 ## Usage
 

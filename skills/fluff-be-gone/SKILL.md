@@ -61,38 +61,36 @@ Switch with "fluff-be-gone lite|full|ultra".
 
 ## Examples
 
-**Before (60 words)**
-> Great question! I'd be happy to help you with that. So, basically, the issue you're seeing is most likely caused by the fact that your environment variable isn't being loaded. Let me explain: Node doesn't read `.env` files automatically. To fix this, you can simply install dotenv. Hope this helps, and let me know if you have any other questions!
+**Before (69 words)**
+> Great question! I'd be happy to help you with that. So, basically, the issue you're seeing is most likely caused by the fact that your function uses a list as a default value. Let me explain: Python only creates default values once, when the function is defined. To fix this, you can simply use None instead. Hope this helps, and let me know if you have any other questions!
 
-**After — full (22 words)**
-> Node doesn't read `.env` automatically, so `API_KEY` is undefined. Load it at startup:
-> ```js
-> import 'dotenv/config';
+**After — full (28 words)**
+> Python creates default values once, so every call shares the same list. Default to `None` instead:
+> ```python
+> def add(item, items=None):
+>     items = [] if items is None else items
 > ```
-> Or run `node --env-file=.env app.js` (Node 20.6+).
 
 **After — ultra**
-> **TL;DR:** Node doesn't load `.env` by itself, so `API_KEY` is undefined.
-> ```bash
-> node --env-file=.env app.js
+> **TL;DR:** The default list is created once and shared by every call, so default to `None`.
+> ```python
+> def add(item, items=None):
+>     items = [] if items is None else items
 > ```
-> (Node 20.6+; otherwise `import 'dotenv/config'`.)
 
 **Avant (FR)**
-> Absolument ! Je comprends tout à fait votre besoin. En fait, pour renommer une branche Git, il suffit tout simplement d'utiliser la commande suivante. N'hésitez pas si vous avez d'autres questions !
+> Absolument ! Je comprends tout à fait votre besoin. En fait, pour centrer un élément en CSS, il suffit tout simplement de passer son parent en flexbox. N'hésitez pas si vous avez d'autres questions !
 
 **Après — full**
-> ```bash
-> git branch -m ancien-nom nouveau-nom
+> ```css
+> .parent { display: flex; justify-content: center; align-items: center; }
 > ```
-> Si elle est déjà poussée : `git push origin -u nouveau-nom` puis `git push origin --delete ancien-nom`.
+> Pour centrer aussi à la verticale, donnez une hauteur au parent, par exemple `min-height: 100vh`.
 
 **Après — ultra (FR)**
-> **TL;DR :** Renommer la branche ; si elle est déjà poussée, change aussi le remote.
-> ```bash
-> git branch -m ancien-nom nouveau-nom
-> git push origin -u nouveau-nom
-> git push origin --delete ancien-nom
+> **TL;DR :** Passer le parent en flexbox, avec une hauteur pour centrer aussi à la verticale.
+> ```css
+> .parent { display: flex; justify-content: center; align-items: center; min-height: 100vh; }
 > ```
 
 ## Self-check before sending

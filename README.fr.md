@@ -1,14 +1,4 @@
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.1.5-c8321e?style=flat-square" alt="version 1.1.5">
-  <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
-  <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
-  <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> · <b>Français</b>
-</p>
+[English](./) · **Français**
 
 ---
 
@@ -28,7 +18,7 @@ fluff-be-gone coupe les **phrases inutiles entières**, pas la grammaire. Les r�
 | Phrases complètes | oui | non | **oui** |
 | La réponse arrive en premier | parfois | oui | **oui** |
 | Lisible par un débutant | oui | pas vraiment | **oui** |
-| Mots dans l'exemple ci-dessous | 32 | non mesuré | **22** |
+| Mots dans l'exemple ci-dessous | 35 | non mesuré | **24** |
 
 ## Avant / après
 
@@ -37,16 +27,16 @@ fluff-be-gone coupe les **phrases inutiles entières**, pas la grammaire. Les r�
 <tr>
 <td>
 
-Absolument ! Je comprends tout à fait ton besoin. En fait, pour renommer une branche Git, il suffit tout simplement d'utiliser la commande suivante. N'hésite pas si tu as d'autres questions !
+Absolument ! Je comprends tout à fait ton besoin. En fait, pour centrer un élément en CSS, il suffit tout simplement de passer son parent en flexbox. N'hésite pas si tu as d'autres questions !
 
 </td>
 <td>
 
-```bash
-git branch -m ancien-nom nouveau-nom
+```css
+.parent { display: flex; justify-content: center; align-items: center; }
 ```
 
-Si elle est déjà poussée : `git push origin -u nouveau-nom` puis `git push origin --delete ancien-nom`.
+Pour centrer aussi à la verticale, donne une hauteur au parent, par exemple `min-height: 100vh`.
 
 </td>
 </tr>
@@ -65,16 +55,11 @@ Si la réponse est non, la phrase part.
 
 </details>
 
-## Installation
+## L'obtenir
 
-**Claude Code** (en plugin) :
+**Claude Code** : ce dépôt est aussi une marketplace de plugins. Ajoute `pixel-noir/fluff-be-gone` depuis le menu des plugins, puis active **fluff-be-gone**.
 
-```text
-/plugin marketplace add pixel-noir/fluff-be-gone
-/plugin install fluff-be-gone@fluff-be-gone
-```
-
-**Autres agents** qui chargent des fichiers `SKILL.md` : télécharge le dossier `skills/fluff-be-gone` de ce dépôt et place-le dans le dossier de skills de ton agent.
+**Autres agents** qui chargent des fichiers de skill : copie le dossier `skills/fluff-be-gone` dans le dossier de skills de ton agent.
 
 ## Utilisation
 
@@ -100,17 +85,13 @@ Change de niveau avec `fluff-be-gone lite`, `fluff-be-gone full` ou `fluff-be-go
 > - les questions de clarification
 > - une explication complète quand tu es perdu ou que tu demandes *pourquoi*
 
-## Changelog
-
-Voir [CHANGELOG.md](CHANGELOG.md).
-
 ## Crédits
 
-Inspiré de [no-fluff](https://github.com/yeaight7/agent-powerups/tree/main/skills/no-fluff) du repo agent-powerups, qui choisit le style télégraphique.
+Inspiré de no-fluff, du repo agent-powerups, qui choisit le style télégraphique.
 
 ## Soutenir
 
-Si ce projet t'a aidé, [offre-moi un café ☕️](https://paypal.me/BEMahdi).
+Si ce projet t'a aidé, tu peux m'offrir un café ☕️ : le lien est en bas de la [page principale](./).
 
 ## Licence
 

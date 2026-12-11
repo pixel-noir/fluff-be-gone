@@ -56,12 +56,6 @@ If the answer is no, the sentence goes.
 
 </details>
 
-## Get it
-
-**Claude Code**: this repository is also a plugin marketplace. Add `pixel-noir/fluff-be-gone` from the plugin menu, then enable **fluff-be-gone**. The [Claude Code plugin docs](https://code.claude.com/docs/en/plugins/overview) show how.
-
-**Other agents** that load skill files: copy the `skills/fluff-be-gone` folder into your agent's skills folder.
-
 ## Usage
 
 Say `fluff-be-gone`, `no fluff`, `be concise` or `stop the fluff`. In French, `sans blabla`, `droit au but` or `va à l'essentiel` work too.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.7 — 2026-12-11
+
+- Directory resubmission: setup section removed from the docs (EN and FR). No change to the skill's behaviour.
+
 ## 1.1.6 — 2026-12-11
 
 - Directory resubmission: setup commands, shell examples and web addresses removed from every file the automated text check reads. The examples now use Python and CSS. Rules, levels and triggers unchanged.

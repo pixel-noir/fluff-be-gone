@@ -56,6 +56,10 @@ If the answer is no, the sentence goes.
 
 </details>
 
+## Where to find it
+
+**fluff-be-gone** is listed in the [Claude directory](https://claude.ai/customize/plugins/id/b3ca8dc0-f976-47dd-8ff2-7413b7c1b1bd%40anthropic-plugin-directory?via=directory). The other ways to get it are in the [latest release notes](https://github.com/pixel-noir/fluff-be-gone/releases/latest).
+
 ## Usage
 
 Say `fluff-be-gone`, `no fluff`, `be concise` or `stop the fluff`. In French, `sans blabla`, `droit au but` or `va à l'essentiel` work too.
